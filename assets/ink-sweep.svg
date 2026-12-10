@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 680" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="trail" x1="0" x2="1" y1=".9" y2=".2" gradientUnits="objectBoundingBox">
+      <stop stop-color="#a56ce0" stop-opacity="0"/>
+      <stop offset=".28" stop-color="#7946bd" stop-opacity=".18"/>
+      <stop offset=".56" stop-color="#d3a3f7" stop-opacity=".29"/>
+      <stop offset="1" stop-color="#8b5ccb" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="dot"><stop stop-color="#efd4ff" stop-opacity=".79"/><stop offset="1" stop-color="#cf94ff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <g fill="none" stroke="url(#trail)">
+    <path d="M-140 702C79 427 293 488 561 402 871 303 1093 234 1665 42" stroke-width="1.15"/>
+    <path d="M-105 714c248-242 462-176 667-272C872 299 1164 266 1585 96" stroke-width=".68"/>
+    <path d="M-213 730c385-189 588-137 894-254 184-71 571-111 997-162" stroke-width=".62" stroke-dasharray="1 9" stroke-linecap="round"/>
+    <path d="M18 603C410 418 889 374 1357 129" stroke-width="19" opacity=".12"/>
+  </g>
+  <g fill="url(#dot)"><circle cx="665" cy="356" r="5"/><circle cx="750" cy="339" r="3"/><circle cx="562" cy="403" r="4"/><circle cx="128" cy="594" r="4"/></g>
+</svg>

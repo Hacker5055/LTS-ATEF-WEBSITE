@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 660">
+  <defs>
+    <linearGradient id="foil" x1="79" y1="471" x2="606" y2="435" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#623495" stop-opacity="0"/>
+      <stop offset=".21" stop-color="#9759d6" stop-opacity=".88"/>
+      <stop offset=".49" stop-color="#c983fa"/>
+      <stop offset=".61" stop-color="#f4c8ff"/>
+      <stop offset=".76" stop-color="#b17de1"/>
+      <stop offset="1" stop-color="#ddaaf7" stop-opacity=".1"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="106" y1="500" x2="619" y2="442" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#a268df" stop-opacity="0"/>
+      <stop offset=".49" stop-color="#e8beff" stop-opacity=".87"/>
+      <stop offset=".72" stop-color="#fcdbff"/>
+      <stop offset="1" stop-color="#b481e4" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <path d="M103 444C138 524 249 555 362 529c91-20 174-63 239-115-54 70-150 127-247 148-113 24-221-15-251-118Z" fill="#914dd0" opacity=".17" transform="translate(0 7)"/>
+  <path d="M103 444C138 524 249 555 362 529c91-20 174-63 239-115-54 70-150 127-247 148-113 24-221-15-251-118Z" fill="url(#foil)"/>
+  <path d="M117 479c50 76 159 74 255 53 81-18 166-62 224-113M141 526c94 91 270 69 437-56" fill="none" stroke="url(#edge)" stroke-width="2" stroke-linecap="round"/>
+</svg>

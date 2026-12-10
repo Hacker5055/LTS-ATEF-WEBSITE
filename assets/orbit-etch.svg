@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 660">
+  <defs>
+    <linearGradient id="chrome" x1=".11" y1=".85" x2=".78" y2=".08" gradientUnits="objectBoundingBox">
+      <stop stop-color="#4c1a8d" stop-opacity=".06"/>
+      <stop offset=".19" stop-color="#7940bd"/>
+      <stop offset=".42" stop-color="#e1baff"/>
+      <stop offset=".51" stop-color="#9570c9"/>
+      <stop offset=".75" stop-color="#553280"/>
+      <stop offset="1" stop-color="#d8b0fb" stop-opacity=".12"/>
+    </linearGradient>
+    <linearGradient id="traces" x1="0" y1=".55" x2="1" y2=".41" gradientUnits="objectBoundingBox">
+      <stop stop-color="#b384fc" stop-opacity=".07"/>
+      <stop offset=".52" stop-color="#b792ef" stop-opacity=".72"/>
+      <stop offset="1" stop-color="#b792ef" stop-opacity=".08"/>
+    </linearGradient>
+  </defs>
+  <g fill="none">
+    <path d="M609 193C535 61 344 55 218 169c-138 124-168 289-66 353 104 65 302 30 426-101" stroke="#a363f2" stroke-opacity=".13" stroke-width="26"/>
+    <path d="M604 198C534 73 356 62 221 173 97 275 55 471 167 522c113 52 300 13 417-117" stroke="url(#chrome)" stroke-width="13" stroke-linecap="round"/>
+    <path d="M603 195C528 68 353 54 213 174 88 281 66 467 169 511c117 49 298 7 405-109" stroke="url(#traces)" stroke-width="2"/>
+    <path d="M656 218C565 67 357 37 199 161 58 272 50 468 146 543c99 77 324 38 457-95" stroke="url(#traces)" stroke-width="1"/>
+    <path d="M608 436c-95 97-278 158-386 127m-68-37C-3 387 169 120 347 89" stroke="url(#traces)" stroke-dasharray="1 7" stroke-linecap="round"/>
+    <path d="M105 268 642 442M154 486 621 151" stroke="url(#traces)" stroke-opacity=".36" stroke-width=".7"/>
+    <circle cx="158" cy="236" r="3" fill="#ddc0ff"/>
+    <circle cx="586" cy="424" r="2" fill="#e4cefb"/>
+    <path d="M102 352h18m-9-9v18m509-119h14m-7-7v14" stroke="#cba9ed" stroke-opacity=".66"/>
+  </g>
+</svg>
