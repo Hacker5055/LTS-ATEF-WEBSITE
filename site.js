@@ -3,48 +3,75 @@
 const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
 const mouseInput = window.matchMedia('(hover: hover) and (pointer: fine)');
 
-// The greeting opens natively. These handlers only add mouse motion and shortcuts.
+// The greeting opens natively; JavaScript only adds dismissal shortcuts.
 {
   const portrait = document.getElementById('portrait');
   const greeting = document.getElementById('portrait-greeting');
 
-  function resetPosition() {
-    portrait.style.removeProperty('--char-x');
-    portrait.style.removeProperty('--char-y');
-  }
-
-  greeting.addEventListener('toggle', resetPosition);
   document.addEventListener('click', event => {
     if (greeting.open && !portrait.contains(event.target)) greeting.open = false;
   });
   document.addEventListener('keydown', event => {
     if (event.key === 'Escape' && greeting.open && !event.defaultPrevented) greeting.open = false;
   });
-  portrait.addEventListener('pointermove', event => {
-    if (event.pointerType !== 'mouse' || motion.matches || !mouseInput.matches || greeting.open) return;
-    const rect = portrait.getBoundingClientRect();
-    const x = (event.clientX - rect.left) / rect.width - 0.5;
-    const y = (event.clientY - rect.top) / rect.height - 0.5;
-    portrait.style.setProperty('--char-x', `${x * 11}px`);
-    portrait.style.setProperty('--char-y', `${y * 7}px`);
-  });
-  portrait.addEventListener('pointerleave', resetPosition);
-  motion.addEventListener?.('change', resetPosition);
 }
 
-// Video links and covers are in the HTML, regardless of whether motion is available.
+// Video links and covers are always in the HTML. Pointer light is an enhancement.
 document.querySelectorAll('.video-card').forEach(card => {
-  function resetTilt() { card.style.transform = ''; }
+  const cover = card.querySelector('.video-thumb');
+  const percent = value => `${Math.max(0, Math.min(1, value)) * 100}%`;
+
+  function resetTilt() {
+    card.style.transform = '';
+    cover.style.removeProperty('--cover-x');
+    cover.style.removeProperty('--cover-y');
+  }
+
   card.addEventListener('pointermove', event => {
     if (event.pointerType !== 'mouse' || motion.matches || !mouseInput.matches) return;
-    const { left, top, width, height } = card.getBoundingClientRect();
-    const x = (event.clientX - left) / width - 0.5;
-    const y = (event.clientY - top) / height - 0.5;
-    card.style.transform = `perspective(950px) rotateX(${-y * 7}deg) rotateY(${x * 7}deg) translateY(-2px)`;
+    const { left, top, width, height } = cover.getBoundingClientRect();
+    const x = (event.clientX - left) / width;
+    const y = (event.clientY - top) / height;
+    cover.style.setProperty('--cover-x', percent(x));
+    cover.style.setProperty('--cover-y', percent(y));
+    card.style.transform = `perspective(1200px) rotateX(${(0.5 - Math.max(0, Math.min(1, y))) * 5}deg) rotateY(${(x - 0.5) * 5}deg) translateY(-2px)`;
   });
   card.addEventListener('pointerleave', resetTilt);
   motion.addEventListener?.('change', resetTilt);
 });
+
+// The whole gallery is visible before JavaScript enhances it with topic filters.
+{
+  const filters = document.querySelector('.video-filters');
+  const grid = document.getElementById('videos-grid');
+  const results = document.getElementById('video-results');
+  const cards = Array.from(grid.querySelectorAll('[data-video-topic]'));
+  const buttons = filters.querySelectorAll('[data-video-filter]');
+  const formatCount = new Intl.NumberFormat('ar-EG');
+
+  for (const button of buttons) {
+    button.addEventListener('click', () => {
+      if (button.getAttribute('aria-pressed') === 'true') return;
+      const topic = button.dataset.videoFilter;
+      const all = topic === 'all';
+      let count = 0;
+      for (const option of buttons) option.setAttribute('aria-pressed', String(option === button));
+      grid.dataset.layout = all ? 'feature' : 'compact';
+      for (const card of cards) {
+        card.hidden = !all && card.dataset.videoTopic !== topic;
+        if (card.hidden) continue;
+        if (!motion.matches) {
+          card.animate?.([{ opacity: .5, translate: '0 7px' }, { opacity: 1, translate: 'none' }], {
+            duration: 235, delay: count * 22, easing: 'ease-out', fill: 'backwards',
+          });
+        }
+        count += 1;
+      }
+      results.textContent = `عدد الفيديوهات المعروضة: ${formatCount.format(count)}`;
+    });
+  }
+  filters.hidden = false;
+}
 
 {
   const days = ['السبت', 'الأحد', 'الاثنين', 'الثلاثاء', 'الأربعاء', 'الخميس', 'الجمعة'];
