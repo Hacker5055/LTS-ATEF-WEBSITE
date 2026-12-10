@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <symbol id="blocks" viewBox="0 0 360 240">
+    <defs><linearGradient id="block-light" x1="0" y1="0" x2=".9" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#f7e2ff"/><stop offset=".62" stop-color="#a975e5"/><stop offset="1" stop-color="#553078"/></linearGradient></defs>
+    <g transform="translate(45 10)" fill="none" stroke="#d9bafb" stroke-width="1.5">
+      <path d="m122 10 122 53v114l-122 53L0 177V63Z" fill="#1c122d"/>
+      <path d="m122 10 122 53-122 53L0 63Z" fill="url(#block-light)"/>
+      <path d="M122 116v114l122-53V63Z" fill="#513180"/>
+      <path d="m122 163 122-53M164 98v113M84 100v113M0 101l122 53" opacity=".46"/>
+      <path d="m122 33 65 28-65 28-65-28Z" fill="#231337"/>
+      <path d="m58 52 64-29 64 29-64 28Z" fill="#dfb6fb"/>
+      <path d="M35 157 77 175v29l-42-18Z" fill="#9a68d5"/>
+      <path d="m167 129 39-16v34l-39 16Z" fill="#c196f5"/>
+    </g>
+  </symbol>
+  <symbol id="network" viewBox="0 0 360 240">
+    <g fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="182" cy="120" r="101"/><circle cx="182" cy="120" r="72" opacity=".55"/><ellipse cx="182" cy="120" rx="102" ry="45" transform="rotate(-28 182 120)"/><ellipse cx="182" cy="120" rx="102" ry="41" transform="rotate(62 182 120)"/><path d="M74 139 273 92M129 33l115 174m-150-38 194-80M152 218l58-196" opacity=".58"/></g>
+    <g fill="currentColor"><circle cx="74" cy="139" r="5"/><circle cx="244" cy="207" r="6"/><circle cx="273" cy="92" r="7"/><circle cx="138" cy="50" r="4"/><circle cx="202" cy="128" r="9"/></g>
+  </symbol>
+  <symbol id="panels" viewBox="0 0 360 240">
+    <g transform="rotate(-16 180 120)" stroke="currentColor" stroke-width="2" fill="none"><path d="M39 37h131v172H39zM180 37h119v82H180zM180 129h119v80H180z"/><path d="m39 175 44-48 39 21 48-64m10 105 31-23 23 12 65-35M39 88l131-35m10 46 119-33" opacity=".6"/><path d="m81 107 24-46 31 16-25 45z" fill="currentColor" opacity=".44"/><circle cx="238" cy="78" r="25"/><path d="M189 150h101m-102 5h61m-61 5h31" opacity=".55"/></g>
+  </symbol>
+  <symbol id="duality" viewBox="0 0 360 240">
+    <g fill="none" stroke="currentColor" stroke-width="2"><path d="m180 25 135 65-135 125L45 90Z"/><path d="M180 25v190L45 90h270M80 119l100-54 100 54M180 192 96 114l84-33 84 33z"/><path d="M180 25 45 90l135 125Z" fill="currentColor" opacity=".29"/><path d="M70 63 32 81m266 70 36-32m-4 16 15-13M38 123l40 44" opacity=".66"/></g>
+  </symbol>
+  <symbol id="mystery" viewBox="0 0 360 240">
+    <g fill="none" stroke="currentColor" stroke-width="1.7"><path d="m180 18 83 48v101l-83 49-83-49V66Z"/><path d="m180 33 70 40v87l-70 42-70-42V73z" opacity=".54"/><path d="M83 116h194M180 6v224" opacity=".5"/><circle cx="180" cy="118" r="38"/><circle cx="180" cy="118" r="25" stroke-dasharray="3 4"/><path d="m180 82 36 36-36 36-36-36z" fill="currentColor" opacity=".5"/></g>
+  </symbol>
+  <symbol id="cipher" viewBox="0 0 360 240">
+    <g stroke="currentColor" stroke-width="2" fill="none"><path d="M112 20h90l54 54v146H112z"/><path d="M202 20v54h54M123 36h62m-61 10h54m-55 10h70" opacity=".6"/><path d="m138 118 18-17 17 17-17 18Zm38 0 18-17 17 17-17 18Zm38 0 18-17 17 17-17 18Z" fill="currentColor" opacity=".53"/><path d="M134 156h99m-99 12h64m12 0h23m-99 12h79m-79 12h42"/><path d="M97 38H81v165h19m171-126h16v127h-16" opacity=".54"/></g>
+  </symbol>
+</svg>
