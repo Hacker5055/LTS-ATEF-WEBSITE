@@ -1,0 +1,8 @@
+{
+  "name": "LTS ATEF — عاطف",
+  "description": "الموقع الرسمي لعاطف (LTS ATEF). فيديوهات عن الأنمي والجيمنج وروبلوكس، وروابط القناة والمجتمع.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
