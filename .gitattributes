@@ -1,0 +1,2 @@
+# Preserve the upstream shader text in the bundled dependency.
+assets/vendor/three.js -whitespace linguist-vendored=true
