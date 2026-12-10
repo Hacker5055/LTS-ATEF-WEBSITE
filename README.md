@@ -18,7 +18,7 @@ npm start
 ## النشر على Vercel
 
 1. بعد رفع الإعدادات ودمجها في `main`، افتح **Add New → Project** في Vercel واعمل **Import** لمستودع `Hacker5055/LTS-ATEF-WEBSITE`.
-2. سيب **Root Directory** على جذر المستودع، واختار **Other** لو اتطلب منك اختيار **Framework Preset**. ملف `vercel.json` بيحدد أمر البناء `npm run build:static` ومجلد النشر `dist`، ومن غير تثبيت حزم أو متغيرات بيئة.
+2. سيب **Root Directory** على جذر المستودع، واختار **Other** لو اتطلب منك اختيار **Framework Preset**. ملف `vercel.json` بيشغّل `node scripts/build-static.mjs` مباشرة وينشر مجلد `dist`، من غير تثبيت حزم أو متغيرات بيئة.
 3. اضغط **Deploy**. لو المشروع مربوط بالفعل، اتأكد إن **Production Branch** هو `main` وإن النشر الجديد مبني من آخر commit عليه.
 
 لمعاينة نفس الملفات اللي هتتنشر:
